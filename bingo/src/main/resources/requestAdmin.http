@@ -1,0 +1,47 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+
+###
+GET localhost:8080/api/admin
+
+###
+POST localhost:8080/api/admin
+Content-Type:application/json
+
+{
+  "name": "Lucas Martins",
+  "email": "lucas.martins@example.com",
+  "userTypeEnum": "ADMINISTRATOR"
+}
+
+###
+POST localhost:8080/api/admin
+Content-Type:application/json
+
+{
+  "name": "Jeyson",
+  "email": "jeyson@example.com",
+  "userTypeEnum": "ADMINISTRATOR"
+}
+
+###
+PUT localhost:8080/api/admin/2
+Content-Type:application/json
+
+{
+  "name": "Jeyson Araujo",
+  "email": "jeyson@example.com",
+  "userTypeEnum": "ADMINISTRATOR"
+}
+
+###
+PUT localhost:8080/api/admin/1
+Content-Type:application/json
+
+{
+  "name": "Lucas Martins",
+  "email": "lucas.martins@example.com",
+  "userTypeEnum": "ADMINISTRATOR"
+}

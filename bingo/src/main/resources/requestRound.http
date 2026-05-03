@@ -1,0 +1,37 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+GET http://localhost:8080/api/rounds
+
+###     Cria um round para o bingo desejado {ID}
+POST http://localhost:8080/api/rounds/bingo/6
+Content-Type: application/json
+
+{
+  "markingModeEnum": "LINE",
+  "award": "Vale Açai de 1 mês gratis"
+
+}
+
+###     Inicia o round para IN_PROGRESS
+PATCH http://localhost:8080/api/rounds/2/start
+
+
+###     Finaliza o round para COMPLETED
+PATCH http://localhost:8080/api/rounds/2/finish
+
+###     Adiciona o número sorteado ao round 2
+POST http://localhost:8080/api/rounds/1/draw
+Content-Type: application/json
+
+{
+  "number": 12
+}
+
+###
+PUT localhost:8080/api/rounds/2
+
+###     Lista os números sorteados no round 2
+GET http://localhost:8080/api/rounds/1/drawn-numbers

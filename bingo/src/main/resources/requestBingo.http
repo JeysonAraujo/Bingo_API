@@ -1,0 +1,61 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+
+###
+GET localhost:8080/api/bingo/1
+
+###     Adiciona um novo Bingo
+POST localhost:8080/api/bingo
+Content-Type: application/json
+
+{
+  "title": "Bingo de Natal",
+  "date": "2025-12-03",
+  "description": "Um bingo legal aí",
+  "bingoStatus": "WAITING",
+  "adminId": 1
+}
+
+
+###     Edita os dados do bingo escolhido
+PUT localhost:8080/api/bingo/6
+Content-Type: application/json
+
+{
+  "title": "Bingo Universitário 2025 - Engenharia Solidária",
+  "date": "2025-08-10",
+  "description": "Evento organizado pelos alunos de engenharia para financiar projetos sociais.",
+  "bingoStatus": "IN_PROGRESS",
+  "adminId": 1
+}
+
+###
+PUT localhost:8080/api/bingo/1
+Content-Type: application/json
+
+{
+  "title": "Charity Bingo 2025 - Updated",
+  "date": "2025-12-15",
+  "description": "Updated event description for local school fundraiser.",
+  "bingoStatus": "IN_PROGRESS",
+  "adminId": 1
+}
+
+###
+DELETE localhost:8080/api/bingo/4
+
+
+###     Inicia o Status do bingo para IN_PROGRESS
+PATCH http://localhost:8080/api/bingo/7/start
+
+
+###     Finaliza o Status do Bingo para COMPLETED
+PATCH http://localhost:8080/api/bingo/1/finish
+
+###
+GET http://localhost:8080/api/bingo/1/rounds
+
+###
+GET /bingo/search?name=teste

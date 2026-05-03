@@ -1,0 +1,30 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+POST http://localhost:8080/api/purchase/pack/1/player/1/seller/1
+Content-Type: application/json
+
+{
+
+}
+
+### FAZER A VENDA REFERENTE AO BINGO {ID} USUÁRIO QUE COMPRA {ID} E O VENDEDOR {ID}
+
+###
+POST http://localhost:8080/api/bingo/1/buy/1/seller/1
+
+
+
+###     Localiza todos as Cartelas
+GET http://localhost:8080/api/card
+
+###     Localiza as cartelas pelo {ID}
+GET http://localhost:8080/api/card/CARD-1BD8D
+
+###     Localiza todos os Cartelões
+GET http://localhost:8080/api/card-pack
+
+###     Localiza os Cartelões pelo {ID}
+GET http://localhost:8080/api/card-pack/PACK-1CCD9

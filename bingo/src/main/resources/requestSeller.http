@@ -1,0 +1,27 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+GET localhost:8080/api/sellers
+
+
+###
+POST localhost:8080/api/sellers
+Content-Type:application/json
+
+{
+  "name": "Lucas",
+  "email": "lucas.martins@example.com",
+  "userTypeEnum": "SELLER"
+}
+
+###
+POST localhost:8080/api/sellers
+Content-Type:application/json
+
+{
+  "name": "Jeyson",
+  "email": "jeyson@example.com",
+  "userTypeEnum": "SELLER"
+}
